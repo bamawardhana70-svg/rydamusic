@@ -1,0 +1,5 @@
+{
+  "name": "Metrolist",
+  "description": "Material 3 Expressive YouTube Music client with real-time Web Audio playback, synced lyrics, equalizer, music recognition, Listen Together rooms, listening statistics, and full library management.",
+  "requestFramePermissions": ["microphone"]
+}
